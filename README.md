@@ -11,7 +11,7 @@ This sits alongside my other portfolios:
 
 ## Progress
 
-**16 projects completed so far,** including the VPC series, the database projects, and the first security projects.
+**17 projects completed so far,** including the VPC series, the database projects, and the first security projects.
 
 ### Foundations: storage and access
 
@@ -32,6 +32,7 @@ This sits alongside my other portfolios:
 | [VPC Peering](https://nextwork.ai/projects/fd75209e-d2a1-5bdd-90e8-bdb9ee49de16) | ✅ Done | [Project folder](amazon-vpc/06-vpc-peering) |
 | [VPC Monitoring with Flow Logs](https://nextwork.ai/projects/6954a600-a89e-56b0-886b-7054da118a3b) | ✅ Done | [Project folder](amazon-vpc/07-vpc-monitoring-flow-logs) |
 | [Access S3 from a VPC](https://nextwork.ai/projects/36d7dc8f-3a9f-51ff-91ae-662077ea9920) | ✅ Done | [Project folder](amazon-vpc/08-access-s3-from-a-vpc) |
+| [VPC Endpoints](https://nextwork.ai/projects/749fab76-0a0b-5822-9b31-c7863050c9bd) | ✅ Done | [Project folder](amazon-vpc/09-vpc-endpoints) |
 
 ### Databases
 
@@ -58,7 +59,7 @@ The KMS and GuardDuty projects come from NextWork's [AWS Security learnlist](htt
 | Storage | S3 static website hosting |
 | Identity and access | IAM users, groups, and policies |
 | Security | Encrypting data with AWS KMS, threat detection with GuardDuty |
-| Networking | VPCs, public and private subnets, VPC traffic flow and security, peering, Flow Logs, S3 access from a VPC |
+| Networking | VPCs, public and private subnets, VPC traffic flow and security, peering, Flow Logs, S3 access from a VPC, VPC endpoints |
 | Databases | Setting up a database with EC2, connecting a web app to it, and loading and querying data in DynamoDB |
 | Troubleshooting | Testing connectivity and tracing traffic between VPC resources |
 
@@ -74,7 +75,8 @@ nextwork-cloud-projects/
 │   ├── 05-testing-vpc-connectivity/
 │   ├── 06-vpc-peering/
 │   ├── 07-vpc-monitoring-flow-logs/
-│   └── 08-access-s3-from-a-vpc/
+│   ├── 08-access-s3-from-a-vpc/
+│   └── 09-vpc-endpoints/
 ├── cloud-security-with-aws-iam/
 │   └── README.md
 ├── database/
