@@ -2,53 +2,64 @@
 
 # NextWork Cloud Projects
 
-Hands-on AWS projects I'm completing through NextWork's **[Cloud Engineer Roadmap](https://nextwork.ai/portfolio/illusionmenon/learnlists/7bcf077e-33d8-5cca-b2b7-c69f43316fb0)**, a 45-project learning path covering the essential skills for a cloud engineer. Each project has its own folder with a README explaining what I built, what went wrong, and what I learned.
+Hands-on AWS projects I'm completing through NextWork's **[AWS Cloud Practitioner Roadmap](https://nextwork.ai/explore/roadmaps/aws-cloud-practitioner-roadmap)**, a 24-project path for people who are new to the cloud or studying for the AWS Certified Cloud Practitioner exam. It starts with setting up AWS, then builds networks, databases, security, and a three-tier web app. Each project has its own folder with a README explaining what I built, what went wrong, and what I learned.
 
 This sits alongside my other portfolios:
 - [AWS Cloud Portfolio](https://github.com/PuseletsoPhiri/aws-cloud-portfolio): the week-by-week CSN AWS bootcamp tasks
 - [NextWork AI Projects](https://github.com/PuseletsoPhiri/nextwork-ai-projects): beginner AI projects with v0, n8n, and CrewAI
+- [IT Ticket Triage with CrewAI](https://github.com/PuseletsoPhiri/it-ticket-triage-crewai): a self-directed multi-agent AI project
 
 ## Progress
 
-**12 of 45 projects complete.** Currently working on the database projects.
+**16 projects completed so far,** including the VPC series, the database projects, and the first security projects.
 
-### Foundations: storage and security
+### Foundations: storage and access
 
-| # | Project | Status | Details |
-|---|---------|--------|---------|
-| 2 | [Host a Website on Amazon S3](https://nextwork.ai/projects/70e2d059-31ab-5f67-8c58-f5edbd451140) | ✅ Done | [Project folder](hosting-a-website-on-s3) |
-| 3 | [Cloud Security with AWS IAM](https://nextwork.ai/projects/51a5fd24-7458-58a6-8653-9b90119a0e4a) | ✅ Done | [Project folder](cloud-security-with-aws-iam) |
+| Project | Status | Details |
+|---------|--------|---------|
+| [Host a Website on Amazon S3](https://nextwork.ai/projects/70e2d059-31ab-5f67-8c58-f5edbd451140) | ✅ Done | [Project folder](hosting-a-website-on-s3) |
+| [Cloud Security with AWS IAM](https://nextwork.ai/projects/51a5fd24-7458-58a6-8653-9b90119a0e4a) | ✅ Done | [Project folder](cloud-security-with-aws-iam) |
 
 ### Networking: the VPC series
 
-| # | Project | Status | Details |
-|---|---------|--------|---------|
-| 4 | [Build a Virtual Private Cloud](https://nextwork.ai/projects/7f907ac7-2473-5c15-a8be-edb36581cdba) | ✅ Done | [Project folder](amazon-vpc/01-build-a-vpc) |
-| 5 | [VPC Traffic Flow and Security](https://nextwork.ai/projects/fe5ed473-5874-57e1-a58f-d9b3d652330c) | ✅ Done | [Project folder](amazon-vpc/02-vpc-traffic-flow-and-security) |
-| 6 | [Creating a Private Subnet](https://nextwork.ai/projects/4e96e29d-98b8-551e-ae93-da39c36e30fd) | ✅ Done | [Project folder](amazon-vpc/03-creating-a-private-subnet) |
-| 7 | [Launching VPC Resources](https://nextwork.ai/projects/8f49d756-9e51-58c0-856a-e71e54f064ab) | ✅ Done | [Project folder](amazon-vpc/04-launching-vpc-resources) |
-| 8 | [Testing VPC Connectivity](https://nextwork.ai/projects/da091986-ef01-5973-a070-b15e174f59d8) | ✅ Done | [Project folder](amazon-vpc/05-testing-vpc-connectivity) |
-| 9 | [VPC Peering](https://nextwork.ai/projects/fd75209e-d2a1-5bdd-90e8-bdb9ee49de16) | ✅ Done | [Project folder](amazon-vpc/06-vpc-peering) |
-| 10 | [VPC Monitoring with Flow Logs](https://nextwork.ai/projects/6954a600-a89e-56b0-886b-7054da118a3b) | ✅ Done | [Project folder](amazon-vpc/07-vpc-monitoring-flow-logs) |
-| 11 | [Access S3 from a VPC](https://nextwork.ai/projects/36d7dc8f-3a9f-51ff-91ae-662077ea9920) | ✅ Done | [Project folder](amazon-vpc/08-access-s3-from-a-vpc) |
+| Project | Status | Details |
+|---------|--------|---------|
+| [Build a Virtual Private Cloud](https://nextwork.ai/projects/7f907ac7-2473-5c15-a8be-edb36581cdba) | ✅ Done | [Project folder](amazon-vpc/01-build-a-vpc) |
+| [VPC Traffic Flow and Security](https://nextwork.ai/projects/fe5ed473-5874-57e1-a58f-d9b3d652330c) | ✅ Done | [Project folder](amazon-vpc/02-vpc-traffic-flow-and-security) |
+| [Creating a Private Subnet](https://nextwork.ai/projects/4e96e29d-98b8-551e-ae93-da39c36e30fd) | ✅ Done | [Project folder](amazon-vpc/03-creating-a-private-subnet) |
+| [Launching VPC Resources](https://nextwork.ai/projects/8f49d756-9e51-58c0-856a-e71e54f064ab) | ✅ Done | [Project folder](amazon-vpc/04-launching-vpc-resources) |
+| [Testing VPC Connectivity](https://nextwork.ai/projects/da091986-ef01-5973-a070-b15e174f59d8) | ✅ Done | [Project folder](amazon-vpc/05-testing-vpc-connectivity) |
+| [VPC Peering](https://nextwork.ai/projects/fd75209e-d2a1-5bdd-90e8-bdb9ee49de16) | ✅ Done | [Project folder](amazon-vpc/06-vpc-peering) |
+| [VPC Monitoring with Flow Logs](https://nextwork.ai/projects/6954a600-a89e-56b0-886b-7054da118a3b) | ✅ Done | [Project folder](amazon-vpc/07-vpc-monitoring-flow-logs) |
+| [Access S3 from a VPC](https://nextwork.ai/projects/36d7dc8f-3a9f-51ff-91ae-662077ea9920) | ✅ Done | [Project folder](amazon-vpc/08-access-s3-from-a-vpc) |
 
 ### Databases
 
-| # | Project | Status | Details |
-|---|---------|--------|---------|
-| 13 | [Aurora Database with EC2](https://nextwork.ai/projects/cee72c3a-f285-55a6-8217-3cee4023a3bf) | ✅ Done | [Project folder](database/01-mysql-database-with-ec2) |
-| 14 | [Connect a Web App with Aurora](https://nextwork.ai/projects/921d7b78-ffa4-5e41-a5b5-aed76c78efad) | ✅ Done | [Project folder](database/02-connecting-a-web-app-with-mysql) |
-| 15 | [Load Data into DynamoDB](https://nextwork.ai/projects/8bd82466-f5ee-569e-9125-2c4c6ce7a07f) | ⬜ Not started | |
-| 16 | [Query Data with DynamoDB](https://nextwork.ai/projects/0001cf4c-8256-52ae-b09c-6e99ed36462f) | ⬜ Not started | |
+| Project | Status | Details |
+|---------|--------|---------|
+| [Aurora Database with EC2](https://nextwork.ai/projects/cee72c3a-f285-55a6-8217-3cee4023a3bf) | ✅ Done | [Project folder](database/01-msql-database-with-ec2) |
+| [Connect a Web App with Aurora](https://nextwork.ai/projects/921d7b78-ffa4-5e41-a5b5-aed76c78efad) | ✅ Done | [Project folder](database/02-connecting-a-web-app-with-mysql) |
+| [Load Data into DynamoDB](https://nextwork.ai/projects/8bd82466-f5ee-569e-9125-2c4c6ce7a07f) | ✅ Done | [Project folder](database/03-load-data-into-dynamodb) |
+| [Query Data with DynamoDB](https://nextwork.ai/projects/0001cf4c-8256-52ae-b09c-6e99ed36462f) | ✅ Done | [Project folder](database/04-query-data-with-dynamodb) |
+
+### Security
+
+The KMS and GuardDuty projects come from NextWork's [AWS Security learnlist](https://nextwork.ai/portfolio/illusionmenon/learnlists/bbc50699-f7da-50ba-8c56-4c8e304a5033).
+
+| Project | Status | Details |
+|---------|--------|---------|
+| [Encrypt Data with AWS KMS](https://nextwork.ai/projects/716e7f81-84d1-51d6-8945-d4860caebf77) | ✅ Done | [Project folder](security/01-encrypt-data-with-aws-kms) |
+| [Threat Detection with GuardDuty](https://nextwork.ai/projects/d3694045-8dc9-5910-99bc-061c82f1bccd) | ✅ Done | [Project folder](security/02-threat-detection-with-guardduty) |
 
 ## Skills practised so far
 
 | Area | What I've used |
 |------|----------------|
-| AWS foundations | S3 static website hosting |
+| Storage | S3 static website hosting |
 | Identity and access | IAM users, groups, and policies |
+| Security | Encrypting data with AWS KMS, threat detection with GuardDuty |
 | Networking | VPCs, public and private subnets, VPC traffic flow and security, peering, Flow Logs, S3 access from a VPC |
-| Databases | Setting up a database with EC2 and connecting a web app to it |
+| Databases | Setting up a database with EC2, connecting a web app to it, and loading and querying data in DynamoDB |
 | Troubleshooting | Testing connectivity and tracing traffic between VPC resources |
 
 ## Repository structure
@@ -68,9 +79,14 @@ nextwork-cloud-projects/
 │   └── README.md
 ├── database/
 │   ├── 01-msql-database-with-ec2/
-│   └── 02-connecting-a-web-app-with-mysql/
-└── hosting-a-website-on-s3/
-    └── README.md
+│   ├── 02-connecting-a-web-app-with-mysql/
+│   ├── 03-load-data-into-dynamodb/
+│   └── 04-query-data-with-dynamodb/
+├── hosting-a-website-on-s3/
+│   └── README.md
+└── security/
+    ├── 01-encrypt-data-with-aws-kms/
+    └── 02-threat-detection-with-guardduty/
 ```
 
 ## Cost control
@@ -83,5 +99,5 @@ No access keys, passwords, or account credentials are stored in this repository.
 I'm Puseletso Phiri, an IT graduate from South Africa building skills in cloud and AI.
 
 - GitHub: [PuseletsoPhiri](https://github.com/PuseletsoPhiri)
-- NextWork portfolio: [https://nextwork.ai/portfolio/exuberant_purple_zany_armadillo](https://nextwork.ai/portfolio/exuberant_purple_zany_armadillo)
 - LinkedIn: [Puseletso Phiri](https://www.linkedin.com/in/puseletso-phiri-705b79b9)
+- NextWork portfolio: [https://nextwork.ai/portfolio/exuberant_purple_zany_armadillo](https://nextwork.ai/portfolio/exuberant_purple_zany_armadillo)
