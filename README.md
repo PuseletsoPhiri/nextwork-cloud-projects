@@ -50,7 +50,6 @@ The KMS and GuardDuty projects come from NextWork's [AWS Security learnlist](htt
 | Project | Status | Details |
 |---------|--------|---------|
 | [Encrypt Data with AWS KMS](https://nextwork.ai/projects/716e7f81-84d1-51d6-8945-d4860caebf77) | ✅ Done | [Project folder](security/01-encrypt-data-with-aws-kms) |
-| [Threat Detection with GuardDuty](https://nextwork.ai/projects/d3694045-8dc9-5910-99bc-061c82f1bccd) | ✅ Done | [Project folder](security/02-threat-detection-with-guardduty) |
 
 ## Skills practised so far
 
@@ -58,7 +57,7 @@ The KMS and GuardDuty projects come from NextWork's [AWS Security learnlist](htt
 |------|----------------|
 | Storage | S3 static website hosting |
 | Identity and access | IAM users, groups, and policies |
-| Security | Encrypting data with AWS KMS, threat detection with GuardDuty |
+| Security | Encrypting data with AWS KMS, securing secrets with Secret Manager |
 | Networking | VPCs, public and private subnets, VPC traffic flow and security, peering, Flow Logs, S3 access from a VPC, VPC endpoints |
 | Databases | Setting up a database with EC2, connecting a web app to it, and loading and querying data in DynamoDB |
 | Troubleshooting | Testing connectivity and tracing traffic between VPC resources |
