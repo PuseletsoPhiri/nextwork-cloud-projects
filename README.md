@@ -87,7 +87,6 @@ nextwork-cloud-projects/
 │   └── README.md
 └── security/
     ├── 01-encrypt-data-with-aws-kms/
-    └── 02-threat-detection-with-guardduty/
 ```
 
 ## Cost control
