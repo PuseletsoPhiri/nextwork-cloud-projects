@@ -38,7 +38,7 @@ This sits alongside my other portfolios:
 
 | Project | Status | Details |
 |---------|--------|---------|
-| [Aurora Database with EC2](https://nextwork.ai/projects/cee72c3a-f285-55a6-8217-3cee4023a3bf) | ✅ Done | [Project folder](database/01-mysql-database-with-ec2) |
+| [Aurora Database with EC2](https://nextwork.ai/projects/cee72c3a-f285-55a6-8217-3cee4023a3bf) | ✅ Done | [Project folder](database/01-msql-database-with-ec2) |
 | [Connect a Web App with Aurora](https://nextwork.ai/projects/921d7b78-ffa4-5e41-a5b5-aed76c78efad) | ✅ Done | [Project folder](database/02-connecting-a-web-app-with-mysql) |
 | [Load Data into DynamoDB](https://nextwork.ai/projects/8bd82466-f5ee-569e-9125-2c4c6ce7a07f) | ✅ Done | [Project folder](database/03-load-data-into-dynamodb) |
 | [Query Data with DynamoDB](https://nextwork.ai/projects/0001cf4c-8256-52ae-b09c-6e99ed36462f) | ✅ Done | [Project folder](database/04-query-data-with-dynamodb) |
