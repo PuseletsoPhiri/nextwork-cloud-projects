@@ -11,7 +11,7 @@ This sits alongside my other portfolios:
 
 ## Progress
 
-**17 projects completed so far,** including the VPC series, the database projects, and the first security projects.
+**18 projects completed so far,** including the VPC series, the database projects, and three security projects.
 
 ### Foundations: storage and access
 
@@ -45,11 +45,13 @@ This sits alongside my other portfolios:
 
 ### Security
 
-The KMS and GuardDuty projects come from NextWork's [AWS Security learnlist](https://nextwork.ai/portfolio/illusionmenon/learnlists/bbc50699-f7da-50ba-8c56-4c8e304a5033).
+The security projects come from NextWork's [AWS Security learnlist](https://nextwork.ai/portfolio/illusionmenon/learnlists/bbc50699-f7da-50ba-8c56-4c8e304a5033).
 
 | Project | Status | Details |
 |---------|--------|---------|
 | [Encrypt Data with AWS KMS](https://nextwork.ai/projects/716e7f81-84d1-51d6-8945-d4860caebf77) | ✅ Done | [Project folder](security/01-encrypt-data-with-aws-kms) |
+| [Secure Secrets with Secrets Manager](https://nextwork.ai/projects/d6a05ea4-6c31-5e53-8688-de54814d6209) | ✅ Done | [Project folder](security/02-secure-secrets-with-secrets-manager) |
+| [Build a Security Monitoring System](https://nextwork.ai/projects/a6948fcf-cdce-53e8-9037-892917ce7585) | ✅ Done | [Project folder](security/03-build-a-security-monitoring-system) |
 
 ## Skills practised so far
 
@@ -57,7 +59,7 @@ The KMS and GuardDuty projects come from NextWork's [AWS Security learnlist](htt
 |------|----------------|
 | Storage | S3 static website hosting |
 | Identity and access | IAM users, groups, and policies |
-| Security | Encrypting data with AWS KMS, securing secrets with Secret Manager |
+| Security | Encrypting data with AWS KMS, managing secrets with Secrets Manager, and building a security monitoring system |
 | Networking | VPCs, public and private subnets, VPC traffic flow and security, peering, Flow Logs, S3 access from a VPC, VPC endpoints |
 | Databases | Setting up a database with EC2, connecting a web app to it, and loading and querying data in DynamoDB |
 | Troubleshooting | Testing connectivity and tracing traffic between VPC resources |
@@ -87,6 +89,8 @@ nextwork-cloud-projects/
 │   └── README.md
 └── security/
     ├── 01-encrypt-data-with-aws-kms/
+    ├── 02-secure-secrets-with-secrets-manager/
+    └── 03-build-a-security-monitoring-system/
 ```
 
 ## Cost control
