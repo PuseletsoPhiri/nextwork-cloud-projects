@@ -50,8 +50,8 @@ The security projects come from NextWork's [AWS Security learnlist](https://next
 | Project | Status | Details |
 |---------|--------|---------|
 | [Encrypt Data with AWS KMS](https://nextwork.ai/projects/716e7f81-84d1-51d6-8945-d4860caebf77) | ✅ Done | [Project folder](security/01-encrypt-data-with-aws-kms) |
-| [Secure Secrets with Secrets Manager](https://nextwork.ai/projects/d6a05ea4-6c31-5e53-8688-de54814d6209) | ✅ Done | [Project folder](security/02-secure-secrets-with-secrets-manager) |
-| [Build a Security Monitoring System](https://nextwork.ai/projects/a6948fcf-cdce-53e8-9037-892917ce7585) | ✅ Done | [Project folder](security/03-build-a-security-monitoring-system) |
+| [Secure Secrets with Secrets Manager](https://nextwork.ai/projects/d6a05ea4-6c31-5e53-8688-de54814d6209) | ✅ Done | [Project folder](security/03-secure-secrets-with-secrets-manager) |
+| [Build a Security Monitoring System](https://nextwork.ai/projects/a6948fcf-cdce-53e8-9037-892917ce7585) | ✅ Done | [Project folder](security/04-build-a-security-monitoring-system) |
 
 ## Skills practised so far
 
@@ -89,8 +89,8 @@ nextwork-cloud-projects/
 │   └── README.md
 └── security/
     ├── 01-encrypt-data-with-aws-kms/
-    ├── 02-secure-secrets-with-secrets-manager/
-    └── 03-build-a-security-monitoring-system/
+    ├── 03-secure-secrets-with-secrets-manager/
+    └── 04-build-a-security-monitoring-system/
 ```
 
 ## Cost control
