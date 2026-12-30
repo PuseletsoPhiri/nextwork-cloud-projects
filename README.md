@@ -2,7 +2,7 @@
 
 # NextWork Cloud Projects
 
-Hands-on AWS projects I'm completing through NextWork's **[AWS Cloud Practitioner Roadmap](https://nextwork.ai/explore/roadmaps/aws-cloud-practitioner-roadmap)**, a 24-project path for people who are new to the cloud or studying for the AWS Certified Cloud Practitioner exam. It starts with setting up AWS, then builds networks, databases, security, and a three-tier web app. Each project has its own folder with a README explaining what I built, what went wrong, and what I learned.
+Hands-on AWS projects I completed through NextWork's **[AWS Cloud Practitioner Roadmap](https://nextwork.ai/explore/roadmaps/aws-cloud-practitioner-roadmap)**, a 24-project path for people who are new to the cloud or studying for the AWS Certified Cloud Practitioner exam. It starts with setting up AWS, then builds networks, databases, security, and a three-tier web app. Each project has its own folder with a README explaining what I built, what went wrong, and what I learned.
 
 This sits alongside my other portfolios:
 - [AWS Cloud Portfolio](https://github.com/PuseletsoPhiri/aws-cloud-portfolio): the week-by-week CSN AWS bootcamp tasks
@@ -11,7 +11,10 @@ This sits alongside my other portfolios:
 
 ## Progress
 
-**22 projects completed so far,** including the VPC series, the database projects, three security projects, and the three-tier web app.
+**22 of the 24 roadmap projects completed,** covering storage, the VPC series, databases, security, and a three-tier web app. I left out two on purpose:
+
+- **Set Up An AWS Account:** I already had an AWS account, so there was nothing to set up.
+- **Threat Detection with GuardDuty:** it requires upgrading my account from the AWS Free plan to a paid plan, which I chose not to do to avoid unexpected charges.
 
 ### Foundations: storage and access
 
