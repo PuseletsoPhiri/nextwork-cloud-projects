@@ -58,7 +58,7 @@ The security projects come from NextWork's [AWS Security learnlist](https://next
 | Project | Status | Details |
 |---------|--------|---------|
 | [Website Delivery with CloudFront](https://nextwork.ai/projects/c1513937-a6bf-53e9-9512-a7d466c0e79c) | ✅ Done | [Project folder](three-tier-web-app/01-website-delivery-with-cloudfront) |
-| [APIs with Lambda + API Gateway](https://nextwork.ai/projects/2af91800-3f42-5fc1-b405-c5069180c0df) | ✅ Done | [Project folder](three-tier-web-app/02-apis-with-lambda-and-api-gateway) |
+| [APIs with Lambda + API Gateway](https://nextwork.ai/projects/2af91800-3f42-5fc1-b405-c5069180c0df) | ✅ Done | [Project folder](three-tier-web-app/02-apis-with-lambda-api-gateway) |
 | [Fetch Data with AWS Lambda](https://nextwork.ai/projects/465096ce-f136-53fb-8a99-ebab7c406cd9) | ✅ Done | [Project folder](three-tier-web-app/03-fetch-data-with-aws-lambda) |
 | [Build a Three-Tier Web App](https://nextwork.ai/projects/f10f5983-0a15-5628-94b2-1cc37b19cb8c) | ✅ Done | [Project folder](three-tier-web-app/04-build-a-three-tier-web-app) |
 
