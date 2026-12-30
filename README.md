@@ -11,7 +11,7 @@ This sits alongside my other portfolios:
 
 ## Progress
 
-**18 projects completed so far,** including the VPC series, the database projects, and three security projects.
+**22 projects completed so far,** including the VPC series, the database projects, three security projects, and the three-tier web app.
 
 ### Foundations: storage and access
 
@@ -38,10 +38,10 @@ This sits alongside my other portfolios:
 
 | Project | Status | Details |
 |---------|--------|---------|
-| [Aurora Database with EC2](https://nextwork.ai/projects/cee72c3a-f285-55a6-8217-3cee4023a3bf) | ✅ Done | [Project folder](databases/01-mysql-database-with-ec2) |
-| [Connect a Web App with Aurora](https://nextwork.ai/projects/921d7b78-ffa4-5e41-a5b5-aed76c78efad) | ✅ Done | [Project folder](databases/02-connecting-a-web-app-with-mysql) |
-| [Load Data into DynamoDB](https://nextwork.ai/projects/8bd82466-f5ee-569e-9125-2c4c6ce7a07f) | ✅ Done | [Project folder](databases/03-load-data-into-dynamodb) |
-| [Query Data with DynamoDB](https://nextwork.ai/projects/0001cf4c-8256-52ae-b09c-6e99ed36462f) | ✅ Done | [Project folder](databases/04-query-data-with-dynamodb) |
+| [Aurora Database with EC2](https://nextwork.ai/projects/cee72c3a-f285-55a6-8217-3cee4023a3bf) | ✅ Done | [Project folder](database/01-msql-database-with-ec2) |
+| [Connect a Web App with Aurora](https://nextwork.ai/projects/921d7b78-ffa4-5e41-a5b5-aed76c78efad) | ✅ Done | [Project folder](database/02-connecting-a-web-app-with-mysql) |
+| [Load Data into DynamoDB](https://nextwork.ai/projects/8bd82466-f5ee-569e-9125-2c4c6ce7a07f) | ✅ Done | [Project folder](database/03-load-data-into-dynamodb) |
+| [Query Data with DynamoDB](https://nextwork.ai/projects/0001cf4c-8256-52ae-b09c-6e99ed36462f) | ✅ Done | [Project folder](database/04-query-data-with-dynamodb) |
 
 ### Security
 
@@ -53,6 +53,15 @@ The security projects come from NextWork's [AWS Security learnlist](https://next
 | [Secure Secrets with Secrets Manager](https://nextwork.ai/projects/d6a05ea4-6c31-5e53-8688-de54814d6209) | ✅ Done | [Project folder](security/03-secure-secrets-with-secrets-manager) |
 | [Build a Security Monitoring System](https://nextwork.ai/projects/a6948fcf-cdce-53e8-9037-892917ce7585) | ✅ Done | [Project folder](security/04-build-a-security-monitoring-system) |
 
+### Three-tier web app
+
+| Project | Status | Details |
+|---------|--------|---------|
+| [Website Delivery with CloudFront](https://nextwork.ai/projects/c1513937-a6bf-53e9-9512-a7d466c0e79c) | ✅ Done | [Project folder](three-tier-web-app/01-website-delivery-with-cloudfront) |
+| [APIs with Lambda + API Gateway](https://nextwork.ai/projects/2af91800-3f42-5fc1-b405-c5069180c0df) | ✅ Done | [Project folder](three-tier-web-app/02-apis-with-lambda-api-gateway) |
+| [Fetch Data with AWS Lambda](https://nextwork.ai/projects/465096ce-f136-53fb-8a99-ebab7c406cd9) | ✅ Done | [Project folder](three-tier-web-app/03-fetch-data-with-aws-lambda) |
+| [Build a Three-Tier Web App](https://nextwork.ai/projects/f10f5983-0a15-5628-94b2-1cc37b19cb8c) | ✅ Done | [Project folder](three-tier-web-app/04-build-a-three-tier-web-app) |
+
 ## Skills practised so far
 
 | Area | What I've used |
@@ -62,6 +71,8 @@ The security projects come from NextWork's [AWS Security learnlist](https://next
 | Security | Encrypting data with AWS KMS, managing secrets with Secrets Manager, and building a security monitoring system |
 | Networking | VPCs, public and private subnets, VPC traffic flow and security, peering, Flow Logs, S3 access from a VPC, VPC endpoints |
 | Databases | Setting up a database with EC2, connecting a web app to it, and loading and querying data in DynamoDB |
+| Content delivery and serverless | CloudFront, Lambda functions, and APIs with API Gateway |
+| Architecture | Building a three-tier web application, layer by layer |
 | Troubleshooting | Testing connectivity and tracing traffic between VPC resources |
 
 ## Repository structure
@@ -87,10 +98,15 @@ nextwork-cloud-projects/
 │   └── 04-query-data-with-dynamodb/
 ├── hosting-a-website-on-s3/
 │   └── README.md
-└── security/
-    ├── 01-encrypt-data-with-aws-kms/
-    ├── 03-secure-secrets-with-secrets-manager/
-    └── 04-build-a-security-monitoring-system/
+├── security/
+│   ├── 01-encrypt-data-with-aws-kms/
+│   ├── 03-secure-secrets-with-secrets-manager/
+│   └── 04-build-a-security-monitoring-system/
+└── three-tier-web-app/
+    ├── 01-website-delivery-with-cloudfront/
+    ├── 02-apis-with-lambda-api-gateway/
+    ├── 03-fetch-data-with-aws-lambda/
+    └── 04-build-a-three-tier-web-app/
 ```
 
 ## Cost control
